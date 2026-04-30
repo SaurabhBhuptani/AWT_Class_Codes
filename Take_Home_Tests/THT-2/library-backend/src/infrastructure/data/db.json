@@ -1,0 +1,181 @@
+{
+  "users": [
+    {
+      "id": "6915bb18-09b9-4f0b-84c0-fc98770640df",
+      "name": "Saurabh",
+      "email": "saurabh@test.com",
+      "passwordHash": "$2a$10$f4PXnNTx54odyfGTQwdZkujd2X5hZLR0qAWaTqhiUkLHmvBiDua9.",
+      "role": "librarian",
+      "status": "Active",
+      "borrowedBooks": [],
+      "createdAt": "2026-04-30T15:25:09.910Z",
+      "updatedAt": "2026-04-30T15:40:47.401Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222222",
+      "name": "Student One",
+      "email": "student1@library.com",
+      "passwordHash": "$2a$10$kM6nxR3BL6bJh.2TuTzG7..jh8nv8wj7oxKPjprZTO20yGTaKu/IC",
+      "role": "student",
+      "status": "Active",
+      "borrowedBooks": [
+        {
+          "transactionId": "tx-1",
+          "bookId": "book-1",
+          "bookTitle": "Clean Code",
+          "dueDate": "2026-05-08"
+        }
+      ],
+      "createdAt": "2026-04-30T15:24:15.141Z",
+      "updatedAt": "2026-04-30T15:24:15.141Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-333333333333",
+      "name": "Student Two",
+      "email": "student2@library.com",
+      "passwordHash": "$2a$10$Gyrot/EB16LIqXnkxaU0POjha4aY7l3LcPiNM7VEO9dwZzORSeWqm",
+      "role": "student",
+      "status": "Active",
+      "borrowedBooks": [
+        {
+          "transactionId": "tx-2",
+          "bookId": "book-3",
+          "bookTitle": "Deep Work",
+          "dueDate": "2026-04-24"
+        }
+      ],
+      "createdAt": "2026-04-30T15:24:15.141Z",
+      "updatedAt": "2026-04-30T15:24:15.141Z"
+    }
+  ],
+  "books": [
+    {
+      "id": "9bb40bb8-a92f-4160-9c7d-ef6d340f6bc6",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "isbn": "9780132350884",
+      "category": "Programming",
+      "totalCopies": 5,
+      "availableCopies": 5,
+      "shelf": "A1",
+      "description": "",
+      "publishedYear": "",
+      "createdAt": "2026-04-30T15:29:24.671Z",
+      "updatedAt": "2026-04-30T15:40:47.400Z"
+    },
+    {
+      "id": "book-1",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "isbn": "9780132350884",
+      "category": "Programming",
+      "totalCopies": 5,
+      "availableCopies": 4,
+      "shelf": "A1",
+      "description": "A handbook of agile software craftsmanship.",
+      "publishedYear": "2008",
+      "createdAt": "2026-04-30T15:24:15.141Z",
+      "updatedAt": "2026-04-30T15:24:15.141Z"
+    },
+    {
+      "id": "book-2",
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt",
+      "isbn": "9780201616224",
+      "category": "Programming",
+      "totalCopies": 4,
+      "availableCopies": 4,
+      "shelf": "A2",
+      "description": "Practical approaches to software development.",
+      "publishedYear": "1999",
+      "createdAt": "2026-04-30T15:24:15.141Z",
+      "updatedAt": "2026-04-30T15:24:15.141Z"
+    },
+    {
+      "id": "book-3",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "isbn": "9781455586691",
+      "category": "Productivity",
+      "totalCopies": 3,
+      "availableCopies": 2,
+      "shelf": "B1",
+      "description": "Rules for focused success in a distracted world.",
+      "publishedYear": "2016",
+      "createdAt": "2026-04-30T15:24:15.141Z",
+      "updatedAt": "2026-04-30T15:24:15.141Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "920d9d9b-a153-4268-a85e-24ef7bf0d0f5",
+      "userId": "6915bb18-09b9-4f0b-84c0-fc98770640df",
+      "userName": "Saurabh",
+      "userEmail": "saurabh@test.com",
+      "bookId": "9bb40bb8-a92f-4160-9c7d-ef6d340f6bc6",
+      "bookTitle": "Clean Code",
+      "type": "Return",
+      "status": "Returned",
+      "issuedAt": "2026-04-30",
+      "dueDate": "2026-05-28",
+      "returnDate": "2026-04-30",
+      "fine": 0,
+      "notes": "",
+      "renewedAt": "2026-04-30",
+      "returnedAt": "2026-04-30",
+      "createdAt": "2026-04-30T15:38:42.896Z",
+      "updatedAt": "2026-04-30T15:40:47.398Z"
+    },
+    {
+      "id": "tx-1",
+      "userId": "22222222-2222-4222-8222-222222222222",
+      "userName": "Student One",
+      "userEmail": "student1@library.com",
+      "bookId": "book-1",
+      "bookTitle": "Clean Code",
+      "type": "Issue",
+      "status": "Issued",
+      "issuedAt": "2026-04-24",
+      "dueDate": "2026-05-08",
+      "returnDate": "",
+      "fine": 0,
+      "notes": "",
+      "createdAt": "2026-04-30T15:24:15.141Z",
+      "updatedAt": "2026-04-30T15:24:15.141Z"
+    },
+    {
+      "id": "tx-2",
+      "userId": "33333333-3333-4333-8333-333333333333",
+      "userName": "Student Two",
+      "userEmail": "student2@library.com",
+      "bookId": "book-3",
+      "bookTitle": "Deep Work",
+      "type": "Issue",
+      "status": "Issued",
+      "issuedAt": "2026-04-10",
+      "dueDate": "2026-04-24",
+      "returnDate": "",
+      "fine": 0,
+      "notes": "Overdue sample",
+      "createdAt": "2026-04-30T15:24:15.141Z",
+      "updatedAt": "2026-04-30T15:24:15.141Z"
+    },
+    {
+      "id": "tx-3",
+      "userId": "22222222-2222-4222-8222-222222222222",
+      "userName": "Student One",
+      "userEmail": "student1@library.com",
+      "bookId": "book-2",
+      "bookTitle": "The Pragmatic Programmer",
+      "type": "Return",
+      "status": "Returned",
+      "issuedAt": "2026-04-02",
+      "dueDate": "2026-04-16",
+      "returnDate": "2026-04-14",
+      "fine": 0,
+      "notes": "",
+      "createdAt": "2026-04-30T15:24:15.141Z",
+      "updatedAt": "2026-04-30T15:24:15.141Z"
+    }
+  ]
+}

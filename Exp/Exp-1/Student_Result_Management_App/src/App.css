@@ -1,0 +1,45 @@
+body {
+  justify-content: center;
+}
+
+.container {
+  font-family: Arial;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+input {
+  display: block;
+  margin: 5px 0;
+  padding: 8px;
+  width: 97%;
+}
+
+button {
+  margin: 5px 5px 5px 0;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.subjects {
+  margin-top: 10px;
+}
+
+.subject {
+  display: inline-block;
+  background: #333;
+  color: white;
+  padding: 5px 10px;
+  margin: 3px;
+  border-radius: 5px;
+}
+
+.student {
+  border-top: 1px solid #ddd;
+  padding: 10px 0;
+}
